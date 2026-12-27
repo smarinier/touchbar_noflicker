@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Copyright (C) 2026 Sébastien Marinier <seb@smarinier.net>
+     SPDX-License-Identifier: AGPL-3.0-or-later -->
+<plist version="1.0">
+<dict>
+    <key>Label</key><string>@LABEL@</string>
+    <key>ProgramArguments</key><array><string>@BIN@</string></array>
+    <key>RunAtLoad</key><true/>
+    <key>KeepAlive</key><true/>
+    <key>ProcessType</key><string>Background</string>
+    <key>StandardOutPath</key><string>@LOG@</string>
+    <key>StandardErrorPath</key><string>@LOG@</string>
+</dict>
+</plist>
